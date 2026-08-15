@@ -1,4 +1,4 @@
-# Pokédex Premium
+# Pokédex 
 
 [![Pokémon](https://img.shields.io/badge/Pokémon-1025-blueviolet?logo=pokemon)](https://pokeapi.co/)
 [![API](https://img.shields.io/badge/API-PokéAPI-red)](https://pokeapi.co/)
